@@ -1,5 +1,5 @@
 const WEB_APP_URL =
-  "https://script.google.com/macros/s/AKfycbx6Pkz1I2KKZbdt1o1YQpZ9Iaczyk_a0VAjIosqPGZvlrjM7ywLs6wYwT19wGnFP9J1/exec";
+  "https://script.google.com/macros/s/AKfycbz8yT7NyQxUaugNQ-xfVqUv9RavvFe1aM4zj0obNoixwHBjDalnBIe6x7WWK7B_kPtdwg/exec";
 
 const SHOW_RATIONALE = false;
 const MAX_SUGGESTIONS = 5;
